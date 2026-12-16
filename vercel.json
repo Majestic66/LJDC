@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/jeux/:category", "destination": "/index.html" },
+    { "source": "/boites-carlos", "destination": "/index.html" },
+    { "source": "/plinko", "destination": "/index.html" },
+    { "source": "/bowling-slots", "destination": "/index.html" }
+  ]
+}

@@ -71,7 +71,10 @@ function Brand() {
 }
 export function CasinoNav() {
   const { pathname } = useLocation();
-  useEffect(() => window.scrollTo(0, 0), [pathname]);
+  useEffect(() => {
+    // Some browsers return a Promise from scrollTo. React expects only a cleanup function or undefined.
+    window.scrollTo(0, 0);
+  }, [pathname]);
   return (
     <header className="top">
       <Brand />
